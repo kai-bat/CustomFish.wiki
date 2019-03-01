@@ -31,4 +31,8 @@ Next, just assign the values in the class as described below:
 
 Once you have assigned the above values to your liking, just call `fish.Register()`## , and it will be added into the game!
 
+### Spawning
+
 The current spawning algorithm involves going through all the creatures spawned by the game, and giving a 10% chance for each one to also spawn a fish added using the Fish Framework.
+
+I will likely add additional functionality in the future for spawning, such as an individual spawn chance for each fish.
