@@ -1,7 +1,7 @@
 # Welcome to the CustomFish wiki!
 This section contains information on creating your own mods with the Fish Framework.
 
-BE AWARE: CREATING MODS WITH THIS FRAMEWORK IS NOT NON-CODER FRIENDLY. YOU MUST HAVE A BASIC UNDERSTANDING OF HOW TO MAKE A MOD WITH QMODS BEFORE 
+BE AWARE: CREATING MODS WITH THIS FRAMEWORK IS NOT NON-CODER FRIENDLY. YOU MUST HAVE A BASIC UNDERSTANDING OF HOW TO MAKE A MOD WITH QMODS BEFORE USING THIS
 
 ## How to create your first mod
 You've probably seen the example MinecraftFish included in this repo already, but if you haven't, take a look at that now!
